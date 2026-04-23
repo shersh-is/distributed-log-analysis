@@ -4,7 +4,7 @@ from splitter import split_file
 from mapper import mapper
 from mapper import parse_status
 from shuffle import shuffle
-from reducers import reducers
+from dnpteam28.reducers import reducers
 
 class MapReduceValidator:
     def __init__(self, test_log_file):

@@ -5,7 +5,7 @@ import sys
 from splitter import split_file
 from mapper import mapper
 from shuffle import shuffle
-from reducers import reducers
+from dnpteam28.reducers import reducers
 
 class PerformanceTest:
     def __init__(self, log_dir="./example_logs"):

@@ -20,7 +20,7 @@ class PerformanceTest:
                 size = os.path.getsize(filepath)
                 log_files.append((filepath, size, filename, i))
             else:
-                print(f"Warning: {filename} not found")
+                print(f"{filename} not found")
         
         return log_files
     
@@ -64,7 +64,7 @@ class PerformanceTest:
         
         log_files = self.get_log_files()
         if not log_files:
-            print("no log files")
+            print("no log files found")
             return
             
         chunk_size = 100
@@ -81,7 +81,7 @@ class PerformanceTest:
         
         log_files = self.get_log_files()
         if not log_files:
-            print("\nno log files")
+            print("no log files found")
             return
         
         largest_file = log_files[-1][0]

@@ -1,11 +1,6 @@
 import random
 
-CRASH_CONFIG = {
-    'enabled': False,
-    'crash_on_chunk': None,
-    'crash_probability': 0.0,
-    'crash_count': 0
-}
+CRASH_CONFIG = {'enabled': False, 'crash_on_chunk': None, 'crash_probability': 0.0, 'crash_count': 0}
 
 def configure_faults(enabled=True, crash_on_chunk=None, crash_probability=0.0):
     global CRASH_CONFIG
@@ -41,7 +36,7 @@ def mapper(chunk, chunk_id=None):
         
         if should_crash:
             CRASH_CONFIG['crash_count'] += 1
-            raise Exception(f"MAPPER CRASH: Chunk {chunk_id} failed during processing")
+            raise Exception(f"chunk {chunk_id} failed during processing")
     
     pairs = []
     for line in chunk:

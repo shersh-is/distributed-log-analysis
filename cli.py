@@ -52,7 +52,7 @@ def main():
     )
 
     # Print a heading before showing results
-    print("SORTING RESULT")
+    print("Status Code | Count")
 
     # Sort results by count (highest first) and print them
     # result.items() gives (status_code, count)

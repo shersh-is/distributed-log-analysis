@@ -13,7 +13,8 @@ CCodes counts HTTP status codes (e.g., 200, 404) in web server logs. MapReduce f
 5. Additional Requirements: `setuptools>=56.0.0`
 
 ## Run ccodes
-Run in terminal: `ccodes --input <path_to_the_.log_file>`
+Run in terminal: `ccodes --input <path_to_the_.log_file>`\
+Try out with example file: `ccodes --input example.log`
 
 ### Flags
 `--workers` (default 4)\

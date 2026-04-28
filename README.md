@@ -9,6 +9,7 @@ CCodes counts HTTP status codes (e.g., 200, 404) in web server logs. MapReduce f
 1. Add all files in one folder
 2. In terminal (Linux or Windows Powershell): `cd <folder_path>`
 3. Run `pip install -e .`
+4. Additional Requirements: `setuptools>=56.0.0`
 
 ## Run ccodes
 Run in terminal: `ccodes --input example.log`
